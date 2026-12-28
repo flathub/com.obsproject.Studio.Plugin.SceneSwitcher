@@ -48,8 +48,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/WarmUpTill/SceneSwitcher.git
-        tag: 1.37.2
-        commit: 6b8e666d5826d3c0784d2bd16c1d309b296f1b7b
+        tag: 1.38.0
+        commit: 2fbaeecac93504cb1614714f89613d61087242f3
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
